@@ -1,0 +1,91 @@
+/* General Font Setup */
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #000;
+}
+
+/* Quest 1: Navbar Styles */
+.navbar {
+    width: 100%;
+    height: 120px;
+    background-color: #dddddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    box-sizing: border-box;
+}
+
+.logo {
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #000;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* Quest 2: Hero Section */
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 450px;
+    background: linear-gradient(180deg, #ffffff 0%, #7d7d7d 100%);
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-title {
+    font-size: 96px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin: 0;
+    line-height: 1.1;
+}
+
+.hero-description {
+    font-size: 24px;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+/* Quest 3: Section Tentang Kami */
+.tentang {
+    background-color: #ffffff;
+    padding: 60px 50px;
+}
+
+.tentang h2 {
+    font-size: 40px;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+.tentang-content {
+    display: flex;
+    gap: 50px;
+}
+
+.card {
+    flex: 1;
+}
+
+.card p {
+    font-size: 16px;
+    line-height: 1.6;
+    font-weight: 500;
+}
